@@ -4,13 +4,6 @@
     "command": "npx -y ccstatusline@latest"
   },
   "alwaysThinkingEnabled": true,
-  "mcpServers": {
-    "serena": {
-      "command": "uvx",
-      "args": ["--from", "serena-mcp", "serena"],
-      "env": {}
-    }
-  },
   "permissions": {
     "allow": [
       "Read",

@@ -220,9 +220,4 @@ link_opencode() {
     if [[ -d "$cua_src" ]] && [[ ! -L "$dest_dir/skills/cua-driver" ]]; then
         link_file "$cua_src" "$dest_dir/skills/cua-driver"
     fi
-
-    local wiki_src="$HOME/.hermes/skills/research/llm-wiki"
-    if [[ -d "$wiki_src" ]] && [[ ! -L "$dest_dir/skills/llm-wiki" ]]; then
-        link_file "$wiki_src" "$dest_dir/skills/llm-wiki"
-    fi
 }
