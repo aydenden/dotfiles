@@ -26,3 +26,6 @@ build/
 __pycache__/
 
 **/.claude/settings.local.json
+
+# beads flock files (bd never deletes them)
+*.gate.lock*
