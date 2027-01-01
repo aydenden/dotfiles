@@ -267,7 +267,6 @@ OpenCode 설정은 개별 파일 심링크 방식으로 관리. 런타임 파일
 |------|------|------|
 | `opencode.json` | symlink | 에이전트·MCP·권한 설정 (읽기 전용) |
 | `AGENTS.md` | symlink | 글로벌 지시사항 (읽기 전용) |
-| `tui.json` | symlink | TUI 설정 (플러그인 배지 포함) |
 | `oh-my-opencode-slim.json` | symlink | oh-my-opencode-slim 플러그인 프리셋 |
 | `opencode.json.local.example` | 참고용 | 머신별 provider/API 키 설정 예시 |
 
